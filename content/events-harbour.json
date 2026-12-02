@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-11-30T22:39:15+0000",
+  "generated": "2026-12-02T06:58:01+0000",
   "events": [
     {
       "id": 211735,
@@ -78,17 +78,6 @@
       "venue": "Harbour Event Centre",
       "link": "https://tixr.com/e/202775",
       "image": "images/events/tixr-202775.jpg",
-      "startsAt": 1797656400000
-    },
-    {
-      "id": 203596,
-      "name": "Tsu Nami - limerence live",
-      "date": "Fri 18 Dec",
-      "doors": "Doors 22:00",
-      "age": "19+",
-      "venue": "Harbour Event Centre · Halo",
-      "link": "https://tixr.com/e/203596",
-      "image": "images/events/tixr-203596.jpg",
       "startsAt": 1797656400000
     },
     {
@@ -255,6 +244,17 @@
       "link": "https://tixr.com/e/214984",
       "image": "images/events/tixr-214984.jpg",
       "startsAt": 1803704400000
+    },
+    {
+      "id": 216529,
+      "name": "Nico Moreno",
+      "date": "Sat 27 Feb",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/216529",
+      "image": "images/events/tixr-216529.jpg",
+      "startsAt": 1803790800000
     },
     {
       "id": 211259,
