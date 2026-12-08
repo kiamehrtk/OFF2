@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-07T22:56:03+0000",
+  "generated": "2026-12-08T21:24:43+0000",
   "events": [
     {
       "id": 211056,
@@ -12,17 +12,6 @@
       "venue": "Harbour Event Centre",
       "link": "https://tixr.com/e/211056",
       "image": "images/events/tixr-211056.jpg",
-      "startsAt": 1797051600000
-    },
-    {
-      "id": 202364,
-      "name": "ALEX WANN",
-      "date": "Fri 11 Dec",
-      "doors": "Doors 22:00",
-      "age": "19+",
-      "venue": "Harbour Event Centre",
-      "link": "https://tixr.com/e/202364",
-      "image": "images/events/tixr-202364.jpg",
       "startsAt": 1797051600000
     },
     {
@@ -38,13 +27,24 @@
     },
     {
       "id": 202775,
-      "name": "THE SHAH - DAIJO",
+      "name": "THE SHAH - DAIJO [HARBOUR THEATRE]",
       "date": "Fri 18 Dec",
       "doors": "Doors 22:00",
       "age": "19+",
       "venue": "Harbour Event Centre",
       "link": "https://tixr.com/e/202775",
       "image": "images/events/tixr-202775.jpg",
+      "startsAt": 1797656400000
+    },
+    {
+      "id": 217749,
+      "name": "Stacked Pres: Crankdat (Official Pre-party)",
+      "date": "Fri 18 Dec",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre · Blueprint",
+      "link": "https://tixr.com/e/217749",
+      "image": "images/events/tixr-217749.jpg",
       "startsAt": 1797656400000
     },
     {
@@ -233,6 +233,17 @@
       "link": "https://tixr.com/e/211259",
       "image": "images/events/tixr-211259.jpg",
       "startsAt": 1804309200000
+    },
+    {
+      "id": 217780,
+      "name": "Paul Van Dyk",
+      "date": "Sat 06 Mar",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/217780",
+      "image": "images/events/tixr-217780.jpg",
+      "startsAt": 1804395600000
     },
     {
       "id": 215399,
