@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-08T21:24:43+0000",
+  "generated": "2026-12-10T00:08:12+0000",
   "events": [
     {
       "id": 211056,
@@ -12,6 +12,17 @@
       "venue": "Harbour Event Centre",
       "link": "https://tixr.com/e/211056",
       "image": "images/events/tixr-211056.jpg",
+      "startsAt": 1797051600000
+    },
+    {
+      "id": 215189,
+      "name": "10 YEARS OF CRUCAST",
+      "date": "Fri 11 Dec",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/215189",
+      "image": "images/events/tixr-215189.jpg",
       "startsAt": 1797051600000
     },
     {
