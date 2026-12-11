@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-10T00:08:12+0000",
+  "generated": "2026-12-11T02:40:14+0000",
   "events": [
     {
       "id": 211056,
@@ -255,6 +255,17 @@
       "link": "https://tixr.com/e/217780",
       "image": "images/events/tixr-217780.jpg",
       "startsAt": 1804395600000
+    },
+    {
+      "id": 217775,
+      "name": "CYCLOPS",
+      "date": "Fri 19 Mar",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre · Halo",
+      "link": "https://tixr.com/e/217775",
+      "image": "images/events/tixr-217775.jpg",
+      "startsAt": 1805518800000
     },
     {
       "id": 215399,
