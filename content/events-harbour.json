@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-14T00:59:35+0000",
+  "generated": "2026-12-15T06:42:52+0000",
   "events": [
     {
       "id": 202775,
@@ -233,6 +233,17 @@
       "link": "https://tixr.com/e/217775",
       "image": "images/events/tixr-217775.jpg",
       "startsAt": 1805518800000
+    },
+    {
+      "id": 218625,
+      "name": "HOLY PRIEST  w/ COLOR K!D & KISTENBRÜGGER",
+      "date": "Sat 20 Mar",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/218625",
+      "image": "images/events/tixr-218625.jpg",
+      "startsAt": 1805605200000
     },
     {
       "id": 215399,
