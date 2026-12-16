@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-15T06:42:52+0000",
+  "generated": "2026-12-16T04:21:49+0000",
   "events": [
     {
       "id": 202775,
@@ -246,6 +246,17 @@
       "startsAt": 1805605200000
     },
     {
+      "id": 218160,
+      "name": "Pete & Bas",
+      "date": "Tue 23 Mar",
+      "doors": "Doors 19:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/218160",
+      "image": "images/events/tixr-218160.jpg",
+      "startsAt": 1805853600000
+    },
+    {
       "id": 215399,
       "name": "HOL! PRESENTS RIP DUBSTEP NORTH AMERICA TOUR 2027",
       "date": "Sat 27 Mar",
@@ -255,6 +266,17 @@
       "link": "https://tixr.com/e/215399",
       "image": "images/events/tixr-215399.jpg",
       "startsAt": 1806210000000
+    },
+    {
+      "id": 218787,
+      "name": "Miss Monique",
+      "date": "Fri 23 Apr",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/218787",
+      "image": "images/events/tixr-218787.jpg",
+      "startsAt": 1808542800000
     }
   ]
 }
