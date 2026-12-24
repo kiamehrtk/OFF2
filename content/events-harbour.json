@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-23T16:40:13+0000",
+  "generated": "2026-12-24T01:30:23+0000",
   "events": [
     {
       "id": 207902,
@@ -79,6 +79,17 @@
       "link": "https://tixr.com/e/213835",
       "image": "images/events/tixr-213835.jpg",
       "startsAt": 1800162000000
+    },
+    {
+      "id": 219971,
+      "name": "KX CHR",
+      "date": "Fri 22 Jan",
+      "doors": "Doors 23:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/219971",
+      "image": "images/events/tixr-219971.jpg",
+      "startsAt": 1800684000000
     },
     {
       "id": 210077,
