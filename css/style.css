@@ -95,7 +95,10 @@ button, input { font-family: inherit; }
   display: flex; align-items: center; justify-content: space-between;
   padding: 22px var(--gutter);
   backdrop-filter: blur(18px);
-  background: linear-gradient(180deg, rgba(0, 2, 5, .82), rgba(0, 2, 5, .18));
+  /* Carries further down than it used to: the hero key art is no longer
+     always dark, and over bright artwork the old .18 bottom stop left the
+     chrome wordmark and nav links washed out and barely legible. */
+  background: linear-gradient(180deg, rgba(0, 2, 5, .88), rgba(0, 2, 5, .45));
   border-bottom: 1px solid var(--border);
 }
 /* Logo is the chrome OFF2 wordmark (images/off2-logo.png, ~3.8:1). Sized by
@@ -228,6 +231,31 @@ section { position: relative; }
     pointer-events: none;
   }
 }
+/* A landscape key-art slide. The poster already carries its own title,
+   line-up, date and venue, so the text overlay is hidden at every width — it
+   would duplicate the artwork and collide with it (same reasoning as the
+   mobile rule further down) — leaving only the ticket CTA on top.
+   `cover` rather than the default `contain`: the art is 1.91:1 against a 16:9
+   box, so it crops ~3% off each side (clear of all text) and stays flush with
+   the beam instead of reopening a letterbox gap. Scoped through .img-slot to
+   beat the generic `.img-slot img` contain rule further down the file. */
+.hero__slide--wide .hero__caption { display: none; }
+.hero__slide--wide .hero__media .img-slot img { object-fit: cover; }
+
+.hero__cta {
+  position: absolute; left: var(--gutter); bottom: 150px; z-index: 3;
+  display: inline-block; pointer-events: auto;
+  font-family: var(--font-display); font-size: 14px; letter-spacing: .24em;
+  text-transform: uppercase; color: var(--btn-text);
+  background: linear-gradient(120deg, var(--accent), var(--white) 55%, #9FD5F8);
+  padding: 15px 30px;
+  transition: transform .3s ease, box-shadow .4s ease, background .3s ease;
+}
+.hero__cta:hover {
+  background: var(--white); color: var(--btn-text);
+  transform: translateY(-2px); box-shadow: 0 14px 40px -14px rgba(126, 200, 245, .8);
+}
+
 .hero__caption { position: absolute; left: var(--gutter); bottom: 156px; max-width: 640px; pointer-events: none; }
 .hero__kicker {
   font-family: var(--font-display); font-size: 15px; letter-spacing: .34em; text-transform: uppercase;
@@ -283,6 +311,27 @@ section { position: relative; }
      band scales with the screen. */
   .hero { aspect-ratio: 300 / 444; }
   .hero__media { bottom: 56px; }
+
+  /* --- single wide slide ---------------------------------------------------
+     The hero holds one landscape poster and no carousel controls, and there
+     is no portrait crop of that artwork. Letterboxing it into the portrait
+     box above wasted roughly half the hero on empty space, so instead the box
+     is sized to the art: height = nav + the poster at its own 1.912 ratio +
+     a strip for the button, which makes the image fill the media area edge to
+     edge with no letterbox. The painted image is exactly as large either way
+     — this only removes the emptiness around it. The poster is inset below
+     the fixed nav, which would otherwise cover its title and line-up.
+     Revert these rules when a portrait slide goes back in; see the note in
+     index.html. */
+  .hero:has(.hero__slide--wide) {
+    --nav-h: 85px;      /* height of the fixed .nav at this breakpoint */
+    --cta-strip: 76px;  /* room for the Get tickets button below the art */
+    aspect-ratio: auto;
+    height: calc(var(--nav-h) + (100vw / 1.912) + var(--cta-strip));
+  }
+  .hero:has(.hero__slide--wide) .hero__media { top: var(--nav-h); bottom: var(--cta-strip); }
+  .hero__slide--wide .hero__media .img-slot img { object-fit: contain; }
+  .hero__cta { bottom: 22px; padding: 12px 20px; font-size: 12px; letter-spacing: .2em; }
   .hero__controls { left: var(--gutter); right: var(--gutter); bottom: 14px; gap: 16px; }
   .hero__dot { width: 32px; }
   .hero__arrow { width: 40px; height: 40px; }

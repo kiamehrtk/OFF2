@@ -54,36 +54,22 @@
 
   <!-- ============ HERO ============ -->
   <section id="top" class="hero">
-    <div class="hero__slide is-active" data-hero-slide="0">
+    <div class="hero__slide hero__slide--wide is-active" data-hero-slide="0">
       <div class="hero__media">
         <div class="img-slot is-filled">
-          <picture>
-            <source media="(max-width: 720px)" srcset="images/festival-doomsnight.jpg">
-            <img src="images/hero-doomsnight.jpg" alt="Dooms Night festival — Alesso, ARMNHMR, Cosmic Gate, Darren Styles, Timmy Trumpet">
-          </picture>
+          <img src="images/hero-lostindreams-feb13.jpg" alt="Lost in Dreams Greater Vancouver — Illenium B2B Dabin, Alan Walker, William Black, Hex Cougar B2B Acyan, Paper Skies, Koji Aiken, Caslow — Saturday 13 February, Tradex, Abbotsford BC">
         </div>
       </div>
       <div class="hero__caption">
-        <div class="hero__kicker" data-cms="hero.slides[0].kicker">Festival · Halloween Edition</div>
-        <div class="hero__title" data-cms="hero.slides[0].title">Doomsnight</div>
-        <div class="hero__meta" data-cms="hero.slides[0].meta">31 Oct · Pacific Coliseum</div>
+        <div class="hero__kicker" data-cms="hero.slides[0].kicker">Festival · Greater Vancouver</div>
+        <div class="hero__title" data-cms="hero.slides[0].title">Lost in Dreams</div>
+        <div class="hero__meta" data-cms="hero.slides[0].meta">13 Feb · Tradex</div>
       </div>
+      <a class="hero__cta" href="https://lostindreams.co" target="_blank" rel="noopener noreferrer">Get tickets</a>
     </div>
-    <div class="hero__slide hero__slide--centred" data-hero-slide="1">
-      <div class="hero__media">
-        <div class="img-slot is-filled">
-          <picture>
-            <source media="(max-width: 720px)" srcset="images/festival-dreamstate.jpg">
-            <img src="images/hero-dreamstate.jpg" alt="Dreamstate Vancouver — Tiësto, Aaron Hibell, Benwal, Darude, Dash Berlin, Matty Ralph, Modeā">
-          </picture>
-        </div>
-      </div>
-      <div class="hero__caption">
-        <div class="hero__kicker" data-cms="hero.slides[1].kicker">Festival · Trance</div>
-        <div class="hero__title" data-cms="hero.slides[1].title">Dreamstate</div>
-        <div class="hero__meta" data-cms="hero.slides[1].meta">28 Nov · Tradex</div>
-      </div>
-    </div>
+
+    <!-- One slide, so no carousel controls. To put the carousel back, add the
+         extra .hero__slide blocks and restore .hero__controls:
 
     <div class="hero__controls">
       <div class="hero__dots" id="hero-dots">
@@ -96,6 +82,9 @@
         <button type="button" class="hero__arrow" id="hero-next" aria-label="Next slide">→</button>
       </div>
     </div>
+
+         ...and drop the single-slide mobile overrides in style.css (search
+         for "single wide slide"). -->
   </section>
 
   </div><!-- /.hero-stack -->

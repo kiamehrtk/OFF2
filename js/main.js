@@ -18,6 +18,9 @@
     var nextBtn = document.getElementById('hero-next');
     var hero = document.getElementById('top');
     if (!slides.length) return;
+    // One slide is not a carousel: show it and skip the autoplay timer, the
+    // hover handlers and the controls wiring (the controls markup is absent).
+    if (slides.length < 2) { slides[0].classList.add('is-active'); return; }
 
     var index = 0;
     var timer = null;
