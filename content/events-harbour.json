@@ -1,7 +1,7 @@
 {
   "venue": "Harbour Event Centre",
   "source": "Tixr groups HARBOUR, LIVE, HALO",
-  "generated": "2026-12-28T01:13:10+0000",
+  "generated": "2026-12-28T20:04:15+0000",
   "events": [
     {
       "id": 207902,
@@ -156,6 +156,17 @@
       "link": "https://tixr.com/e/217950",
       "image": "images/events/tixr-217950.jpg",
       "startsAt": 1803099600000
+    },
+    {
+      "id": 220103,
+      "name": "MAHMUT ORHAN",
+      "date": "Sat 20 Feb",
+      "doors": "Doors 22:00",
+      "age": "19+",
+      "venue": "Harbour Event Centre",
+      "link": "https://tixr.com/e/220103",
+      "image": "images/events/tixr-220103.jpg",
+      "startsAt": 1803186000000
     },
     {
       "id": 214984,
